@@ -15,6 +15,7 @@
 
 - [Overview](#overview)
 - [Quick Start](#quick-start)
+- [Example](#example)
 - [Architecture](#architecture)
 - [Wrapper Scripts](#wrapper-scripts)
   - [Python Wrapper](#python-wrapper)
@@ -71,6 +72,16 @@ python3 wopr_stripe.py
 ```
 
 **Press `Ctrl-C` to exit cleanly.**
+
+---
+
+## 📸 Example
+
+Here's what the WOPR Stripe animation looks like in action:
+
+![WOPR Python Animation](wopr-python.png)
+
+The animation displays a centered band of blinking red and amber/yellow lights across your terminal, creating a WarGames-inspired visual effect.
 
 ---
 
