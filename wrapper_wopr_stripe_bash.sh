@@ -1,0 +1,3 @@
+#!/bin/bash
+CENTER_BIAS_ROWS=10 BAND_FRAC=0.90 BAND_MAX=30 BAND_MIN=30 ./wopr_stripe.sh
+
