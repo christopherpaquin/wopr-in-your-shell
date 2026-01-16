@@ -1,5 +1,7 @@
 # 🎮 WOPR Stripe Animation
 
+![WOPR Console](wopr.png)
+
 ![Python](https://img.shields.io/badge/python-3.6+-blue.svg)
 ![Bash](https://img.shields.io/badge/bash-4.0+-green.svg)
 ![License](https://img.shields.io/badge/license-MIT-orange.svg)
@@ -47,14 +49,12 @@ The WOPR Stripe creates a centered band of animated lights across your terminal 
 ### Using the Python Wrapper (Recommended)
 
 ```bash
-cd /home/cpaquin/Scripts/WOPR
 ./wrapper_wopr_stripe_python.sh
 ```
 
 ### Using the Bash Wrapper
 
 ```bash
-cd /home/cpaquin/Scripts/WOPR
 ./wrapper_wopr_stripe_bash.sh
 ```
 
