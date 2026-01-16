@@ -1,6 +1,6 @@
 # 🎮 WOPR Stripe Animation
 
-![WOPR Console](wopr.png)
+![WOPR Console](wargames.gif)
 
 ![Python](https://img.shields.io/badge/python-3.6+-blue.svg)
 ![Bash](https://img.shields.io/badge/bash-4.0+-green.svg)
